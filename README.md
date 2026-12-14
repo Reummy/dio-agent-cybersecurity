@@ -39,7 +39,7 @@ Além de reproduzir o fluxo base de análise e perguntas de contexto, implemente
 
 1. Clone este repositório e acesse a pasta raiz do projeto (onde está o `AGENTS.md`):
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Reummy/dio-agent-cybersecurity.git
    cd dio-agent-cybersecurity
    ```
 2. Com o **Hermes** instalado no ambiente, inicie o agente dentro do diretório do projeto:
